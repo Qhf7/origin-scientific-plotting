@@ -1,5 +1,9 @@
 # Color Palettes & Matching Rules (*Origin 学术图表*)
 
+<sub>📎 <b>Origin Scientific Plotting</b> · <a href="../README.md">README</a> · <a href="../SKILL.md">SKILL.md</a> · <a href="format_and_journal_specs.md">排版规范</a> · <a href="color_palettes.md">配色</a> · <a href="chart_catalog.md">图表</a></sub>
+
+Exact HEX values for **five discrete palettes**, their same-hue light tints, continuous colormap directions and pairing rules — Chapters 4, 5, 6 and 8.
+
 All palettes below are extracted directly from *Origin 学术图表* (Chapters 4, 5, 6, 7, 8).
 
 ![Origin Palettes and Themes Showcase](../examples/origin_palettes_showcase.png)

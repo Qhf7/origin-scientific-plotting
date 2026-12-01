@@ -12,6 +12,8 @@ description: >-
 
 # Origin Scientific Plotting (`Origin 学术图表` Standard)
 
+<sub>📎 <a href="README.md">README</a> · <a href="references/format_and_journal_specs.md">排版规范</a> · <a href="references/color_palettes.md">配色</a> · <a href="references/chart_catalog.md">图表图谱</a> · <a href="scripts/origin_style.py">样式引擎</a></sub>
+
 This skill enforces the exact plotting formats, typography, axis/tick styling,
 color palettes, and export specifications defined in *Origin 学术图表* (张敏, 2025).
 

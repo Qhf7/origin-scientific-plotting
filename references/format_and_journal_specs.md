@@ -1,5 +1,9 @@
 # Formatting & Journal Specifications (*Origin 学术图表*, Ch. 1, 3.5, 8)
 
+<sub>📎 <b>Origin Scientific Plotting</b> · <a href="../README.md">README</a> · <a href="../SKILL.md">SKILL.md</a> · <a href="format_and_journal_specs.md">排版规范</a> · <a href="color_palettes.md">配色</a> · <a href="chart_catalog.md">图表</a></sub>
+
+Seven parts: **physical dimensions & layout, typography, line weights, axes & ticks, legends & significance, export & compression, and the three-line table** — from Chapters 1, 3.5 and 8.
+
 > [!IMPORTANT]
 > 始终遵循 **“固定缩放因子 = 1（100%）”** 原则：按目标期刊栏宽（mm）直接出图，确保图中的 `pt` 字号与印刷/Word 排版完全一致，切勿在排版软件中二次缩放。
 

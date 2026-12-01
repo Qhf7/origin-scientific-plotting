@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If this skill or style engine helps your work, please cite the book and this repository."
+title: "Origin Scientific Plotting"
+abstract: >-
+  An agent skill and matplotlib style engine for publication-grade scientific
+  figures, following the physical dimensions, typography, line weights, axis
+  conventions, color palettes and export specifications of 《Origin 学术图表》
+  (Zhang Min, 2025).
+type: software
+authors:
+  - alias: "Qhf7"
+    website: "https://github.com/Qhf7"
+repository-code: "https://github.com/Qhf7/origin-scientific-plotting"
+url: "https://github.com/Qhf7/origin-scientific-plotting"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-01"
+keywords:
+  - scientific-visualization
+  - publication-figures
+  - matplotlib
+  - origin
+  - color-palettes
+  - agent-skill
+references:
+  - type: book
+    title: "Origin 学术图表"
+    authors:
+      - family-names: "张"
+        given-names: "敏"
+    publisher:
+      name: "电子工业出版社"
+    year: 2025
+    isbn: "978-7-121-50503-4"

@@ -1,5 +1,9 @@
 # Chart Taxonomy & Formatting Rules (*Origin 学术图表*, Ch. 4–7 & 9)
 
+<sub>📎 <b>Origin Scientific Plotting</b> · <a href="../README.md">README</a> · <a href="../SKILL.md">SKILL.md</a> · <a href="format_and_journal_specs.md">排版规范</a> · <a href="color_palettes.md">配色</a> · <a href="chart_catalog.md">图表</a></sub>
+
+Chart-by-chapter details on **axes, legends, annotations and color mapping** for relationship, comparison, composition, distribution and statistical charts — Chapters 4–7 and 9.
+
 ## Chapter 4: Relationship Charts (`关系型图表`)
 1. **Scatter & Rug Scatter (`4.1.1`)**:
    - Hollow or semi-transparent circles (`○`, `alpha=0.50`), darker edge + lighter fill (`同色系搭配`).

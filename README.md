@@ -18,7 +18,6 @@
     <img src="https://img.shields.io/github/stars/Qhf7/origin-scientific-plotting?style=flat-square&color=F14040&label=stars" alt="Stars">
     <img src="https://img.shields.io/github/forks/Qhf7/origin-scientific-plotting?style=flat-square&color=37AD6B&label=forks" alt="Forks">
     <img src="https://img.shields.io/github/last-commit/Qhf7/origin-scientific-plotting?style=flat-square&color=1A6FDF&label=last%20commit" alt="Last commit">
-    <img src="https://img.shields.io/github/repo-size/Qhf7/origin-scientific-plotting?style=flat-square&color=8C8C8C&label=size" alt="Repo size">
   </p>
 
   <p>

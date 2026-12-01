@@ -114,19 +114,19 @@ def make_banner(path):
 # 2. Palette board
 # --------------------------------------------------------------------------- #
 def make_palette_board(path):
-    width, height = 1800, 940
+    width, height = 1800, 1120
     fig, ax = _canvas(width, height)
 
     margin = 70
     usable = width - 2 * margin
 
-    ax.text(margin, 868, "Color System", fontsize=21, color=INK, fontproperties=LATIN,
+    ax.text(margin, 1040, "Color System", fontsize=21, color=INK, fontproperties=LATIN,
             fontweight="bold", va="baseline")
-    ax.text(margin, 830, "《Origin 学术图表》第 4–8 章 · 逐色提取的离散色板与同色系浅色衍生色",
-            fontsize=9.6, color=INK_SOFT, fontproperties=CJK, va="baseline")
-    ax.text(width - margin, 830, "上排：基色      下排：50% 浅色衍生（同色系填充）",
-            fontsize=8.2, color=INK_MUTED, fontproperties=CJK, va="baseline", ha="right")
-    ax.plot([margin, width - margin], [796, 796], color=HAIRLINE, lw=0.8)
+    ax.text(margin, 1000, "《Origin 学术图表》第 4–8 章 · 逐色提取的离散色板与同色系浅色衍生色",
+            fontsize=10.4, color=INK_SOFT, fontproperties=CJK, va="baseline")
+    ax.text(width - margin, 1000, "上排：基色      下排：50% 浅色衍生（同色系填充）",
+            fontsize=9.0, color=INK_MUTED, fontproperties=CJK, va="baseline", ha="right")
+    ax.plot([margin, width - margin], [966, 966], color=HAIRLINE, lw=0.8)
 
     sections = [
         ("color4line", "Origin 2025 默认 12 色 · 线条 / 符号 / 箱体", "4.1.1 · 7.1.1 · 8.2.1"),
@@ -136,16 +136,16 @@ def make_palette_board(path):
         ("candy", "高饱和分类配色 7 色", "4.1.16 · 6.15"),
     ]
 
-    chip_h = 36
-    tint_h = 8
+    chip_h = 44
+    tint_h = 9
     gap = 7
-    y_top = 770
+    y_top = 938
 
     labels = []
     for name, note, ref in sections:
-        name_text = ax.text(0, 0, name, fontsize=10.5, color=INK, fontproperties=LATIN,
+        name_text = ax.text(0, 0, name, fontsize=11.4, color=INK, fontproperties=LATIN,
                             fontweight="bold", va="baseline")
-        note_text = ax.text(0, 0, note, fontsize=8.4, color=INK_SOFT, fontproperties=CJK,
+        note_text = ax.text(0, 0, note, fontsize=9.2, color=INK_SOFT, fontproperties=CJK,
                             va="baseline")
         labels.append((name_text, note_text, ref))
 
@@ -159,31 +159,29 @@ def make_palette_board(path):
         tinted = name in osl.DERIVED_TINTS
         tints = osl.DERIVED_TINTS.get(name, [])
 
-        chip_top = y_top - 34
+        chip_top = y_top - 36
         name_text.set_position((margin, y_top - 12))
         name_w = name_text.get_window_extent(renderer).width
         note_text.set_position((margin + name_w + 14, y_top - 12))
-        ax.text(width - margin, y_top - 12, ref, fontsize=7.6, color=INK_MUTED,
+        ax.text(width - margin, y_top - 12, ref, fontsize=8.4, color=INK_MUTED,
                 fontproperties=LATIN, va="baseline", ha="right")
 
         for i, color in enumerate(colors):
             x = margin + i * (chip_w + gap)
             ax.add_patch(Rectangle((x, chip_top - chip_h), chip_w, chip_h, facecolor=color,
                                    edgecolor="#D9D9D9", lw=0.5))
-            ax.text(x + chip_w / 2, chip_top - chip_h / 2 - 3.5, color.upper(),
-                    fontsize=7.0, color=_ink_on(color), fontproperties=LATIN,
+            ax.text(x + chip_w / 2, chip_top - chip_h / 2 - 4, color.upper(),
+                    fontsize=9.2, color=_ink_on(color), fontproperties=LATIN,
                     ha="center", va="baseline")
             if tinted and i < len(tints):
                 ax.add_patch(Rectangle((x, chip_top - chip_h - 3 - tint_h), chip_w, tint_h,
                                        facecolor=tints[i], edgecolor="none"))
 
-        y_top -= 100 if tinted else 88
+        y_top -= 114 if tinted else 102
 
     # continuous colormaps
-    ax.text(margin, 248, "Continuous colormaps", fontsize=10.5, color=INK,
+    ax.text(margin, 340, "Continuous colormaps", fontsize=11.4, color=INK,
             fontproperties=LATIN, fontweight="bold", va="baseline")
-    ax.text(margin + 372, 248, "连续映射 · 气泡图 / 热图 / 脊线图", fontsize=8.4,
-            color=INK_SOFT, fontproperties=CJK, va="baseline")
 
     maps = [
         ("viridis", "连续变量默认", osl.get_colormap("viridis")),
@@ -194,18 +192,18 @@ def make_palette_board(path):
     bar_w = (usable - 3 * 22) / 4
     for i, (name, note, cmap) in enumerate(maps):
         x = margin + i * (bar_w + 22)
-        ax.text(x, 214, name, fontsize=8.6, color=INK, fontproperties=LATIN, va="baseline")
-        ax.text(x, 194, note, fontsize=7.4, color=INK_MUTED, fontproperties=CJK, va="baseline")
+        ax.text(x, 314, name, fontsize=9.4, color=INK, fontproperties=LATIN, va="baseline")
+        ax.text(x, 292, note, fontsize=8.0, color=INK_MUTED, fontproperties=CJK, va="baseline")
         grad = np.linspace(0, 1, 512).reshape(1, -1)
-        ax.imshow(grad, extent=[x, x + bar_w, 146, 176], aspect="auto", cmap=cmap,
+        ax.imshow(grad, extent=[x, x + bar_w, 244, 274], aspect="auto", cmap=cmap,
                   interpolation="bilinear", zorder=2)
-        ax.add_patch(Rectangle((x, 146), bar_w, 30, facecolor="none", edgecolor="#D9D9D9", lw=0.5))
+        ax.add_patch(Rectangle((x, 244), bar_w, 30, facecolor="none", edgecolor="#D9D9D9", lw=0.5))
 
-    ax.plot([margin, width - margin], [116, 116], color=HAIRLINE, lw=0.8)
-    ax.text(margin, 84,
+    ax.plot([margin, width - margin], [204, 204], color=HAIRLINE, lw=0.8)
+    ax.text(margin, 168,
             "同色系搭配（4.1.1）：饱和色描边 + 浅色填充；重叠数据 alpha = 0.50。灰阶填充须相差 ≥ 20%，且落在 10%–80% 灰区。",
-            fontsize=9.0, color=INK_SOFT, fontproperties=CJK, va="baseline")
-    ax.text(width - margin, 36, "github.com/Qhf7/origin-scientific-plotting", fontsize=7.6,
+            fontsize=9.8, color=INK_SOFT, fontproperties=CJK, va="baseline")
+    ax.text(width - margin, 96, "github.com/Qhf7/origin-scientific-plotting", fontsize=8.2,
             color=INK_MUTED, fontproperties=LATIN, va="baseline", ha="right")
 
     fig.savefig(path, dpi=DPI, facecolor="white")

@@ -180,7 +180,7 @@ def make_palette_board(path):
         y_top -= 114 if tinted else 102
 
     # continuous colormaps
-    ax.text(margin, 340, "Continuous colormaps", fontsize=11.4, color=INK,
+    ax.text(margin, 352, "Continuous colormaps", fontsize=11.4, color=INK,
             fontproperties=LATIN, fontweight="bold", va="baseline")
 
     maps = [

@@ -10,7 +10,7 @@
     <a href="#-快速开始"><img src="https://img.shields.io/badge/Python-3.10%2B-37AD6B?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+"></a>
     <a href="scripts/origin_style.py"><img src="https://img.shields.io/badge/Matplotlib-Style_Engine-515151?style=flat-square" alt="Matplotlib"></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-CC9900?style=flat-square" alt="License MIT"></a>
-    <a href="#-图表图谱"><img src="https://img.shields.io/badge/Charts-40%2B_types-B177DE?style=flat-square" alt="Chart types"></a>
+    <a href="#-图表图谱"><img src="https://img.shields.io/badge/Charts-30%2B_types-B177DE?style=flat-square" alt="Chart types"></a>
     <a href="CITATION.cff"><img src="https://img.shields.io/badge/Cite-CITATION.cff-ED0000?style=flat-square" alt="Cite"></a>
   </p>
 

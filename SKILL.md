@@ -8,6 +8,8 @@ description: >-
   experimental or statistical data, format figures for academic journals
   (Cell, Nature, Science, PNAS, Lancet, etc.), or style matplotlib/seaborn
   charts in OriginLab publication style.
+  中文触发：科研绘图、学术图表、期刊配图、论文插图、Origin 风格、
+  散点图 / 柱状图 / 箱线图 / 火山图 / 热图、显著性标注、投稿级导出。
 ---
 
 # Origin Scientific Plotting (`Origin 学术图表` Standard)

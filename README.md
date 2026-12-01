@@ -6,11 +6,11 @@
   <p><sub>Origin 2025 标准 · Arial 字体 · 85 / 114 / 174 mm 期刊栏宽 · 同色系深浅配色 · SVG / PDF / LZW-TIFF 一键导出</sub></p>
 
   <p>
-    <a href="#specs"><img src="https://img.shields.io/badge/Origin_2025-Publication_Standard-1A6FDF?style=flat-square" alt="Origin 2025 Standard"></a>
-    <a href="#quickstart"><img src="https://img.shields.io/badge/Python-3.10%2B-37AD6B?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+"></a>
+    <a href="#-期刊尺寸与排版规范"><img src="https://img.shields.io/badge/Origin_2025-Publication_Standard-1A6FDF?style=flat-square" alt="Origin 2025 Standard"></a>
+    <a href="#-快速开始"><img src="https://img.shields.io/badge/Python-3.10%2B-37AD6B?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+"></a>
     <a href="scripts/origin_style.py"><img src="https://img.shields.io/badge/Matplotlib-Style_Engine-515151?style=flat-square" alt="Matplotlib"></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-CC9900?style=flat-square" alt="License MIT"></a>
-    <a href="#catalog"><img src="https://img.shields.io/badge/Charts-40%2B_types-B177DE?style=flat-square" alt="Chart types"></a>
+    <a href="#-图表图谱"><img src="https://img.shields.io/badge/Charts-40%2B_types-B177DE?style=flat-square" alt="Chart types"></a>
     <a href="CITATION.cff"><img src="https://img.shields.io/badge/Cite-CITATION.cff-ED0000?style=flat-square" alt="Cite"></a>
   </p>
 
@@ -22,18 +22,16 @@
   </p>
 
   <p>
-    <a href="#overview">概述</a> ·
-    <a href="#preview">效果预览</a> ·
-    <a href="#palettes">配色体系</a> ·
-    <a href="#specs">排版规范</a> ·
-    <a href="#catalog">图表图谱</a> ·
-    <a href="#quickstart">快速开始</a> ·
-    <a href="#api">API 速查</a> ·
-    <a href="#faq">FAQ</a>
+    <a href="#-概述">概述</a> ·
+    <a href="#️-效果预览">效果预览</a> ·
+    <a href="#-配色体系">配色体系</a> ·
+    <a href="#-期刊尺寸与排版规范">排版规范</a> ·
+    <a href="#-图表图谱">图表图谱</a> ·
+    <a href="#-快速开始">快速开始</a> ·
+    <a href="#-api-速查">API 速查</a> ·
+    <a href="#-faq">FAQ</a>
   </p>
 </div>
-
-<a id="overview" name="overview"></a>
 
 ## 📌 概述
 
@@ -53,8 +51,6 @@
 | TIFF 动辄几十 MB，投稿系统传不上去 | **RGB + LZW 无损压缩**，体积通常降到 1/10 |
 
 ---
-
-<a id="preview" name="preview"></a>
 
 ## 🖼️ 效果预览
 
@@ -119,8 +115,6 @@ VOLCANO_COLORS["Up"]          # '#CD3337'                          语义色：�
 
 ---
 
-<a id="specs" name="specs"></a>
-
 ## 📏 期刊尺寸与排版规范
 
 | 版式 | Cell Press | Nature | PNAS / 通用 |
@@ -156,8 +150,6 @@ flowchart LR
 ```
 
 ---
-
-<a id="quickstart" name="quickstart"></a>
 
 ## 🚀 快速开始
 
@@ -241,8 +233,6 @@ python examples/palette_showcase.py  # 配色板与坐标轴主题展示卡
 
 ---
 
-<a id="catalog" name="catalog"></a>
-
 ## 📚 图表图谱
 
 <details>
@@ -261,8 +251,6 @@ python examples/palette_showcase.py  # 配色板与坐标轴主题展示卡
 > 逐图细则（坐标轴、图例、标注与配色映射）见 [`references/chart_catalog.md`](references/chart_catalog.md)。
 
 ---
-
-<a id="api" name="api"></a>
 
 ## 🧩 API 速查
 
@@ -313,8 +301,6 @@ origin-scientific-plotting/
 </details>
 
 ---
-
-<a id="faq" name="faq"></a>
 
 ## ❓ FAQ
 

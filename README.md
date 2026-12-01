@@ -81,11 +81,11 @@
 
 | 维度 | 实现内容 | 原书章节 |
 | :--- | :--- | :--- |
-| 📐 **物理尺寸** | Cell `85 / 114 / 174 mm`、Nature `89 / 183 mm`、PNAS `178 mm`、A4 Word `146.4 mm`、2×2 子图 `57 mm`，按毫米直接创建画布 | `1.2` · `1.4.2` · `8.5.2` |
-| 🎨 **原书配色** | `Color4Line`、`Bold1`、`Lancet`、`Paired`、`Candy` 五套离散色板与浅色衍生色；`viridis(_r)`、`custom_polar`、`watermelon` 连续映射 | `4.1` · `5.2` · `6.15` · `8.3.1` |
-| 🖋 **排版与线宽** | 默认 `Arial / Helvetica`（可切 `Times New Roman` 与中文字体回退）；标准档 `7.5–9 pt`、紧凑子图 `5.5–6.5 pt`；线宽 `0.35–1.5 pt` | `1.2` · `1.3` · `8.5.2` |
-| 📏 **坐标轴与标注** | `origin-box` / `origin-open` / `origin-central` / `ggplot2-gray` / `seaborn-grid` 五套主题；显著性括号、参照线分区、指引线标注 | `3.5.2` · `4.1.1–4.1.5` · `8.3.3` |
-| 📦 **出版级导出** | 矢量 `SVG` + 嵌入字体 `PDF`（`fonttype=42`），光栅 `TIFF`（RGB + LZW，300 / 600 / 1000 dpi）与 `PNG` 预览 | `1.4.3–1.4.7` · `8.5.2` |
+| 📐 **尺寸** | Cell `85 / 114 / 174 mm`、Nature `89 / 183 mm`、PNAS `178 mm`、A4 Word `146.4 mm`、2×2 子图 `57 mm`，按毫米直接创建画布 | `1.2` · `1.4.2` · `8.5.2` |
+| 🎨 **配色** | `Color4Line`、`Bold1`、`Lancet`、`Paired`、`Candy` 五套离散色板与浅色衍生色；`viridis(_r)`、`custom_polar`、`watermelon` 连续映射 | `4.1` · `5.2` · `6.15` · `8.3.1` |
+| 🖋 **排版** | 默认 `Arial / Helvetica`（可切 `Times New Roman` 与中文字体回退）；标准档 `7.5–9 pt`、紧凑子图 `5.5–6.5 pt`；线宽 `0.35–1.5 pt` | `1.2` · `1.3` · `8.5.2` |
+| 📏 **坐标轴** | `origin-box` / `origin-open` / `origin-central` / `ggplot2-gray` / `seaborn-grid` 五套主题；显著性括号、参照线分区、指引线标注 | `3.5.2` · `4.1.1–4.1.5` · `8.3.3` |
+| 📦 **导出** | 矢量 `SVG` + 嵌入字体 `PDF`（`fonttype=42`），光栅 `TIFF`（RGB + LZW，300 / 600 / 1000 dpi）与 `PNG` 预览 | `1.4.3–1.4.7` · `8.5.2` |
 
 ---
 

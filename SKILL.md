@@ -55,3 +55,15 @@ Follow these steps whenever generating any scientific figure:
      - **Vector**: `SVG` (preferred for editing) and `PDF` with embedded fonts (`fonttype=42`).
      - **Raster**: `TIFF` with **LZW compression** (`300 dpi` color/halftone, `600 dpi` combination figures, `1000 dpi` monochrome line art) + `PNG` preview.
    - Always inspect the rendered output image via `read_file` before finishing to verify zero label clipping, no overlapping text, correct inward ticks, and faithful palette rendering.
+
+## Environment & Dependencies
+
+- Python `>= 3.10` with `matplotlib >= 3.6`, `numpy >= 1.21`, `pillow >= 9.0` (see [requirements.txt](./requirements.txt)).
+- If the runtime sandbox does not have them yet, install once before plotting:
+
+  ```bash
+  pip install -r requirements.txt
+  ```
+
+- The style engine resolves fonts with a fallback stack (`Arial → Helvetica → Helvetica Neue → DejaVu Sans`; CJK: `PingFang SC → Hiragino Sans GB → Noto Sans SC`). On a minimal Linux container without Arial, install `fonts-liberation` or pass `font="DejaVu Sans"` — sizes stay true because figures are created at the final physical width.
+- No network access is required at plot time; `scripts/origin_style.py` only depends on the three packages above.

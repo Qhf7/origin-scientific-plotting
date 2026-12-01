@@ -277,6 +277,7 @@ python examples/palette_showcase.py  # 配色板与坐标轴主题展示卡
 origin-scientific-plotting/
 ├── SKILL.md                          # Agent Skill 主入口：五步绘图工作流与硬性规范
 ├── README.md
+├── requirements.txt                  # matplotlib / numpy / pillow
 ├── CITATION.cff                      # 引用信息（GitHub 直接显示 Cite 按钮）
 ├── LICENSE                           # MIT
 ├── references/
